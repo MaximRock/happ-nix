@@ -55,11 +55,11 @@ let
 in
 stdenv.mkDerivation rec {
   pname = "happ";
-  version = "4.8.3";
+  version = "4.8.17";
 
   src = fetchurl {
     url = "https://github.com/Happ-proxy/happ-desktop/releases/download/${version}/Happ.linux.x64.deb";
-    hash = "sha256-fGpPZcgdH+u7AKwDbnn7nVGhdFk39tptTV2F6eYt6e0=";
+    hash = "sha256-031fS1IG0vzapL2yPy1ZCZQHJZJnx0PAtqk8h7mnC0s=";
   };
 
   nativeBuildInputs = [
