@@ -18,5 +18,7 @@ jobs:
       - name: Check flake
         run: nix flake check --show-trace
 
-      - name: Check updater syntax
-        run: bash -n scripts/update.sh
+      - name: Check shell script syntax
+        run: |
+          bash -n scripts/update.sh
+          bash -n scripts/release.sh

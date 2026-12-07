@@ -120,6 +120,16 @@ can crash the client on some compositors.
 Action runs `scripts/update.sh`, checks the latest stable release, builds it and
 opens a pull request. Prereleases are ignored.
 
+After merging an update, create the tag and GitHub release with:
+
+```sh
+scripts/release.sh
+```
+
+The script verifies that `main` is in sync, builds the package, creates the
+`happ-<version>` tag and publishes the release as Latest. Use `--dry-run` to
+preview the actions.
+
 To update an existing flake input:
 
 ```sh
